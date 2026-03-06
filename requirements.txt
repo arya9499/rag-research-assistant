@@ -1,0 +1,7 @@
+gradio==6.8.0
+sentence-transformers
+faiss-cpu
+transformers
+pymupdf
+numpy
+torch
