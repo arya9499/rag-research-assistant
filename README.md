@@ -54,3 +54,8 @@ python app.py
 Open:
 
 http://127.0.0.1:7860
+
+## Live Demo
+(After deployment)
+
+https://huggingface.co/spaces/arya9499/rag-research-assistant
