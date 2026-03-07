@@ -22,7 +22,7 @@ This project implements a Retrieval-Augmented Generation (RAG) system that can a
 
 1. Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/rag-research-assistant.git
+git clone https://github.com/arya9499/rag-research-assistant.git
 
 2. Install dependencies
 
@@ -37,4 +37,4 @@ Open http://127.0.0.1:7860
 ## Live Demo
 (After deployment)
 
-https://huggingface.co/spaces/YOUR_USERNAME/rag-research-assistant
+https://huggingface.co/spaces/arya9499/rag-research-assistant
