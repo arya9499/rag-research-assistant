@@ -12,17 +12,17 @@ pinned: false
 
 # 📄 RAG Research Assistant
 
-This project implements a Retrieval-Augmented Generation (RAG) system that answers questions from research papers.
+This project demonstrates a Retrieval-Augmented Generation (RAG) system
+that answers questions from research papers.
 
 ## Features
 
-- Upload and process multiple PDFs
+- Upload research papers (PDF)
 - Built-in AI knowledge base
 - Semantic chunking
-- Vector search using FAISS
-- LLM-powered answers
+- Vector search with FAISS
+- LLM-based answer generation
 - Streaming responses
-- Interactive UI using Gradio
 
 ## Example Questions
 
@@ -35,12 +35,3 @@ This project implements a Retrieval-Augmented Generation (RAG) system that answe
 ```bash
 pip install -r requirements.txt
 python app.py
-
-Open:
-
-http://127.0.0.1:7860
-
-## Live Demo
-(After deployment)
-
-https://huggingface.co/spaces/arya9499/rag-research-assistant
