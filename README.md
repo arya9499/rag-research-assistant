@@ -5,50 +5,35 @@ colorFrom: indigo
 colorTo: green
 sdk: gradio
 sdk_version: "6.8.0"
+python_version: "3.10"
 app_file: app.py
 pinned: false
 ---
 
 # 📄 RAG Research Assistant
 
-This project implements a Retrieval-Augmented Generation (RAG) system that can answer questions from research papers.
+This project implements a Retrieval-Augmented Generation (RAG) system that answers questions from research papers.
 
 ## Features
 
-- Upload and process multiple PDF research papers
-- Default AI knowledge base when no files are uploaded
-- Semantic text chunking
+- Upload and process multiple PDFs
+- Built-in AI knowledge base
+- Semantic chunking
 - Vector search using FAISS
-- LLM-based answer generation
+- LLM-powered answers
 - Streaming responses
 - Interactive UI using Gradio
-
-## Tech Stack
-
-- Python
-- Gradio
-- SentenceTransformers
-- FAISS
-- Hugging Face Transformers
 
 ## Example Questions
 
 - What problem does BERT solve?
-- Explain the Transformer architecture.
-- What is Retrieval-Augmented Generation?
+- Explain transformers.
+- What is retrieval augmented generation?
 
-## Local Setup
+## Run Locally
 
-Clone the repository:
-
-git clone https://github.com/YOUR_USERNAME/rag-research-assistant.git
-
-Install dependencies:
-
+```bash
 pip install -r requirements.txt
-
-Run the app:
-
 python app.py
 
 Open:
