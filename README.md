@@ -35,3 +35,4 @@ that answers questions from research papers.
 ```bash
 pip install -r requirements.txt
 python app.py
+```
